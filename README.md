@@ -1,11 +1,40 @@
-<div align="center">
+# Alfaplatformx.com
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+> **Experimental AI-services platform placeholder**
 
-  <h1>Built with AI Studio</h2>
+## Stan projektu
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+To repozytorium jest obecnie szkicem / pracą w toku. W chwili przygotowania
+dokumentacji nie zawiera uruchamialnej aplikacji ani konfiguracji zależności,
+dlatego README nie opisuje nieistniejącego procesu instalacji, funkcji czy
+integracji.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Zawartość potwierdzona w repozytorium
 
-</div>
+- ``README.md` — a generated AI Studio banner and link`
+
+## Użytkowanie
+
+Materiały można przeglądać bezpośrednio na GitHubie lub po sklonowaniu
+repozytorium. Gdy pojawi się kod, warto dodać manifest zależności, przykład
+konfiguracji bez sekretów, instrukcję uruchomienia i testy.
+
+## Ograniczenia
+
+Nazwa i krótki opis repozytorium wskazują kierunek projektu, ale nie są
+specyfikacją działającego produktu. Nie należy traktować tego repozytorium jako
+gotowego narzędzia ani podstawy do decyzji operacyjnych.
+
+## Kolejne kroki
+
+Publish the application source, its runtime requirements and an independently maintained deployment guide before describing it as a platform.
+
+## Współpraca
+
+Zgłoszenia dotyczące doprecyzowania celu, struktury lub pierwszego
+implementowanego komponentu są mile widziane.
+
+## Licencja
+
+W repozytorium nie ma pliku licencji. Przed ponownym użyciem materiałów należy
+uzgodnić warunki z właścicielem projektu.
